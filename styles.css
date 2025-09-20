@@ -295,3 +295,62 @@ div.container{
     color: black;
     font-weight: 600;
 }
+/* Responsive Grid */
+@media (max-width: 1024px) {
+    .grid-container {
+        grid-template-columns: 1fr 3fr;
+    }
+    .content>.card {
+        width: calc(50% - 20px); /* 2 cards per row */
+        padding: 10px;
+    }
+    #artists img, .same-size img {
+        width: 140px;
+        height: 140px;
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr; /* sidebar on top */
+    }
+    .flex-container {
+        height: auto;
+    }
+    .scroll-container {
+        height: auto;
+    }
+    .content>.card {
+        width: calc(50% - 10px); /* 2 cards per row */
+    }
+    #artists img, .same-size img {
+        width: 120px;
+        height: 120px;
+    }
+    .heading {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .content>.card {
+        width: 100%; /* 1 card per row */
+    }
+    #artists img, .same-size img {
+        width: 100px;
+        height: 100px;
+    }
+    .heading h1, .heading h2 {
+        font-size: 16px;
+    }
+    .preview {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+    }
+    .preview button {
+        margin: 10px 0 0 0;
+    }
+}
+
