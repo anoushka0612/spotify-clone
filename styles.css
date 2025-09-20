@@ -1,0 +1,297 @@
+html{
+    background-color: black;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: 1.2fr 4fr;
+    gap: 10px;
+    background-color: black;
+    padding: 10px;
+    margin-bottom: 0%;
+   
+}
+.flex-container{
+    display: flex;
+    flex-direction: column;
+    height: 86vh;
+
+}
+.scroll-content h3{
+    padding: 20px 15px 0px 15px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+.scroll-content p{
+    padding: 0px 15px 0px 15px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+.scroll-content .btn.btn-lg{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: black;
+    border: 0;
+    outline: 0;
+    background-color: white;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    padding: 8px 15px;
+    margin-left: 20px;
+    display: inline-block;
+    text-align: center;
+}
+.sidebar{
+    background-color: #252323;
+    border-radius: 5%;
+}
+.extra-info{
+    padding: 30px 10px;
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-right: 30px;
+    text-align: left;
+}
+.extra-info li{
+    list-style: none;
+    padding: 0px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+}
+.extra-info ul{
+    padding: 0px;
+}
+#info a{
+    color:#939088;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-right: 10px;
+}
+#info button{
+    border-radius: 25px;
+    border-width: 0.5px;
+    border-style: solid;
+    border-color: #939088;
+    background-color: #111111;
+    padding: 2px 10px;
+    color: white;
+    margin-top: 12px;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+.scroll-content{
+    margin-top: 15px;
+    overflow-y: scroll;
+    height: 165px;
+    margin-right: 0px;
+}    
+.scroll-content::-webkit-scrollbar{
+    background: transparent;
+}
+.scroll-content::-webkit-scrollbar-thumb {
+    background: transparent;
+    width: 10px;
+}
+.scroll-content::-webkit-scrollbar-thumb:hover{
+    background: #5c5b5b;
+    width: 3px;
+}
+.scroll-container{
+    height: 86vh;
+    overflow-y: overlay;
+    overflow-x: hidden;
+}
+.scroll-container::-webkit-scrollbar{
+    background: transparent;
+    display:block;
+    width: 15px;
+}
+.scroll-container::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scroll-container::-webkit-scrollbar-track-piece{
+    background: transparent;
+  }
+.scroll-container::-webkit-scrollbar-thumb {
+    background: transparent; 
+  }  
+.scroll-container::-webkit-scrollbar-thumb:hover {
+    background: #555; 
+  }
+.card{
+    flex: 1;
+    padding: 10px 10px 10px 10px;
+    margin: 2px;
+    color: antiquewhite;
+}
+div .card{
+    background-color: #111111;
+    color: white;
+}
+.card a{
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+}
+.top{
+    flex: 0;
+    padding-top: 0px;
+    padding-left: 20px;
+    
+}
+.bottom{
+    flex: 5;
+    margin-bottom: 10px;
+    padding-bottom: 2px;
+}  
+.btn.btn-secondary{
+    background-color: white;
+    border-radius: 25px;
+    width: 120px;
+    line-height: 25px;
+    color: black;
+    margin: 0px 20px;
+    padding: 10px 20px;
+}
+header,.d-flex{
+    background-color: #111111;
+    padding-top: 8px;
+    border-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    height: 65px;
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+div.container{
+    padding: 0px;
+}
+.text-end>p,button{
+    font-family: Arial, Helvetica, sans-serif ;
+    font-size: 17px;
+    font-weight: 600;
+}
+.bottom>.row{
+    display: flex;    
+}
+#first{
+    flex:6;
+}
+#second{
+    flex:1.5;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    background-color: #111111;
+}
+.heading{
+    display:flex;
+    padding-top: 30px;
+    padding-left: 20px;
+}
+.heading a{
+    text-decoration: none;
+    color: white;
+    font-weight: 650;
+}
+.scroll-container{
+    background: linear-gradient(rgba(11,11,11,0),rgba(11,11,11,1));
+}
+.content{
+    display:flex;
+    flex-direction: row;
+    margin-bottom: 40px;
+}
+.content>.card{
+    width:17px;
+    height: 220px;
+    background-color: transparent;
+    border: 0px;
+    padding-left: 17px;
+    padding-right: 17px;
+}
+#artists img{
+    border-radius: 50%;
+    height: 160px;
+    width: 160px;
+}
+.same-font h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    padding-top: 5px;
+}
+.same-font p{
+    font-size: 15px;
+    color: #939088;
+    font-weight: 530;
+}
+.same-size img{
+    border-radius: 10%;
+    height: 160px;
+    width: 160px;
+}
+.row-container h5{
+    color: white;
+    font-size: 17px;
+}
+.nav a{
+    color: #888583;
+    font-weight: 500;
+}
+.main footer{
+    margin-top: 40px;
+}
+.ms-3>button{
+    border-radius: 50%;
+    background-color: #252323;
+}
+.row-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.company{
+    margin: 30px 20px 50px 20px;
+    border-top-style: solid;
+    border-top-width: 2px;
+    border-top-color: #252323;
+    border-radius: 0px;
+    color: #939088;
+    font-weight: 600;
+}
+.preview{
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right, #ae2896, #509bf5);
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: 0px 10px 10px 10px;
+}
+.preview .text{
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 10px 0px 10px;
+}
+.preview button{
+    display: inline-block;
+    border-radius: 25px;
+    font-size: 15px;
+    padding: 12px 30px 12px 30px;
+    border: 0px;
+    margin: 15px 20px 10px 10px;
+    color: black;
+    font-weight: 600;
+}
